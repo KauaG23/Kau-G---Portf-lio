@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfólio | Kauã Gonçalves Cruz</title>
+
+  <style>
+    * { margin:0; padding:0; box-sizing:border-box; font-family: Arial, sans-serif; }
+
+    body {
+      background: radial-gradient(circle at top, #151515, #0b0b0b);
+      color: #fff;
+    }
+
+    header {
+      padding: 40px 20px 25px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2.8rem;
+      letter-spacing: 1px;
+    }
+
+    header p {
+      color: #aaa;
+      margin-top: 8px;
+      font-size: 1.1rem;
+    }
+
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 25px 15px;
+    }
+
+    h2 {
+      text-align: center;
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+    }
+
+    .projects {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 15px;
+    }
+
+    .card {
+      background: #161616;
+      padding: 12px;
+      border-radius: 12px;
+      transition: 0.3s ease;
+      border: 1px solid #222;
+    }
+
+    .card:hover {
+      transform: translateY(-8px) scale(1.01);
+      border-color: #00bfff55;
+      box-shadow: 0 10px 30px rgba(0,191,255,0.08);
+    }
+
+    .thumb-wrapper {
+      position: relative;
+    }
+
+    .thumb {
+      width: 100%;
+      border-radius: 10px;
+      display: block;
+    }
+
+    .play {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      width: 50px;
+      height: 50px;
+      background: rgba(0,0,0,0.6);
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 20px;
+      color: #fff;
+      opacity: 0;
+      transition: 0.3s;
+    }
+
+    .thumb-wrapper:hover .play {
+      opacity: 1;
+    }
+
+    .card h3 {
+      margin-top: 10px;
+      font-size: 1.1rem;
+    }
+
+    .card p {
+      color: #aaa;
+      font-size: 0.9rem;
+      margin-top: 5px;
+      line-height: 1.4;
+    }
+
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      color: #00bfff;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 0.9rem;
+    }
+
+    .card a:hover {
+      text-decoration: underline;
+    }
+
+    .about {
+      margin-top: 50px;
+      text-align: center;
+      max-width: 650px;
+      margin-left: auto;
+      margin-right: auto;
+      color: #ccc;
+      line-height: 1.5;
+      font-size: 0.95rem;
+    }
+
+    .about p {
+      margin-top: 6px;
+    }
+
+    footer {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px;
+      border-top: 1px solid #222;
+      margin-top: 60px;
+      color: #777;
+      font-size: 0.9rem;
+    }
+
+    .contact {
+      text-align: right;
+      color: #aaa;
+    }
+
+    .contact a {
+      color: #00bfff;
+      text-decoration: none;
+    }
+
+    .contact a:hover {
+      text-decoration: underline;
+    }
+
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Kauã Gonçalves Cruz</h1>
+    <p>Editor de Vídeo focado em conteúdo dinâmico e envolvente</p>
+  </header>
+
+  <div class="container">
+
+    <section>
+      <h2>Projetos</h2>
+
+      <div class="projects">
+
+        <div class="card">
+          <a href="https://youtube.com/shorts/2DXPtgS2ANc" target="_blank">
+            <div class="thumb-wrapper">
+              <img class="thumb" src="https://img.youtube.com/vi/2DXPtgS2ANc/hqdefault.jpg">
+              <div class="play">▶</div>
+            </div>
+          </a>
+          <h3>Tempo da Luz</h3>
+          <p>Como a luz nos faz ver o universo no passado, até estrelas que já não existem.</p>
+          <a href="https://youtube.com/shorts/2DXPtgS2ANc" target="_blank">Assistir</a>
+        </div>
+
+        <div class="card">
+          <a href="https://youtube.com/shorts/taDxQzovf9s" target="_blank">
+            <div class="thumb-wrapper">
+              <img class="thumb" src="https://img.youtube.com/vi/taDxQzovf9s/hqdefault.jpg">
+              <div class="play">▶</div>
+            </div>
+          </a>
+          <h3>Diógenes, o Cínico</h3>
+          <p>A filosofia de Diógenes em uma visão direta, crítica e sem filtros.</p>
+          <a href="https://youtube.com/shorts/taDxQzovf9s" target="_blank">Assistir</a>
+        </div>
+
+        <div class="card">
+          <a href="https://youtube.com/shorts/iYoUJSnksjk" target="_blank">
+            <div class="thumb-wrapper">
+              <img class="thumb" src="https://img.youtube.com/vi/iYoUJSnksjk/hqdefault.jpg">
+              <div class="play">▶</div>
+            </div>
+          </a>
+          <h3>Jason e Vaas</h3>
+          <p>Os paralelos entre Jason e Vaas e o que isso revela sobre a história.</p>
+          <a href="https://youtube.com/shorts/iYoUJSnksjk" target="_blank">Assistir</a>
+        </div>
+
+        <div class="card">
+          <a href="https://youtube.com/shorts/i9Pyynj9XRA" target="_blank">
+            <div class="thumb-wrapper">
+              <img class="thumb" src="https://img.youtube.com/vi/i9Pyynj9XRA/hqdefault.jpg">
+              <div class="play">▶</div>
+            </div>
+          </a>
+          <h3>Ser Homem</h3>
+          <p>Uma reflexão intensa sobre responsabilidade, propósito e o peso das escolhas.</p>
+          <a href="https://youtube.com/shorts/i9Pyynj9XRA" target="_blank">Assistir</a>
+        </div>
+
+      </div>
+
+      <section class="about">
+        <h2>Sobre mim</h2>
+        <p>
+          Sou editor de vídeo focado em conteúdos curtos e envolventes para redes sociais.
+          Trabalho com ritmo, cortes e narrativa para prender a atenção do início ao fim.
+        </p>
+        <p>
+          Já produzi vídeos sobre curiosidades, filosofia, games e conteúdos mais reflexivos,
+          sempre buscando deixar cada projeto dinâmico e com identidade.
+        </p>
+        <p>
+          Meu objetivo é transformar ideias simples em vídeos que realmente chamam atenção
+          e geram engajamento.
+        </p>
+      </section>
+
+    </section>
+
+  </div>
+
+  <footer>
+    <p>© 2026 - Kauã Gonçalves Cruz</p>
+    <div class="contact">
+      <div>Entre em contato</div>
+      <a href="https://instagram.com/kauagck" target="_blank">@kauagck</a><br>
+      <a href="mailto:kauag2325@gmail.com">kauag2325@gmail.com</a>
+    </div>
+  </footer>
+
+</body>
+</html>
